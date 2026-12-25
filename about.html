@@ -1,31 +1,19 @@
 <!DOCTYPE html> 
 <html>  
     <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Golos+Text:wght@400..900&display=swap" rel="stylesheet">
+       
         <link rel="stylesheet" type = "text/css" href = "style.css">
         <title>Kyle Stapf</title>  
           <link rel="icon" type="image/x-icon" href="thumbnails/favicon/favicon.ico">
     </head>
 
-    <body onload= "preLoad('aboutButton')">
-    <script defer src = "script.js"></script>
-      <tabs>
-        <button type = "button" class = "tabButton" id = "projectButton" onclick="switchTab('index.html')">Projects</button>
-        <button type = "button" class = "tabButton" id = "personalButton" onclick="switchTab('personal.html')">Personal</button>
-        <button type = "button" class = "tabButton" id = "aboutButton">About me</button>
-      </tabs>
+    <body>
+          <img id = "banner" src = "img\12.21.2026websitebannerFinal.png" alt \= "placeholder">
+        <sections>
+            <sectionTab type="button" onclick="location.href='index.html';" id = "projectTab">PROJECTS</sectionTab>
+            <sectionTab type="button" onclick="location.href='personal.html';" id = "personalTab">PERSONAL</sectionTab>
+            <sectionTab class = 'selectedTab' type="button" onclick="location.href='about.html';" id = "aboutTab">ABOUT</sectionTab>
+        </sections>
 
-      <about>
-        <content>
-          <aboutHeader>UNDER CONSTRUCTION!!!</aboutHeader>
-          <br>
-          <br>
-          UNDER CONSTRUCTION!!!
-
-        </content>
-        <img class = "aboutPicture" src = 'thumbnails/kyle.jpg'>
-      </about>
     </body>
 </html>
