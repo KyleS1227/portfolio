@@ -1,52 +1,26 @@
 *{
-   background-color: rgb(0, 0, 0);
+   background-color: rgb(3, 3, 3);
    color:rgb(255, 255, 255);
    margin: 0px;
 
 }
 
+
 #banner{
    width:100vw;
-   position: absolute;
    top: 0;
    left: 0;
 
    
 }
-bannerTitle{
-   background-color: rgba(0, 0, 0, 0);
-   position: absolute;
-   z-index: 2;
-   display: grid;
-   grid-template-columns: auto auto auto auto;
-   grid-gap: 5px;
-}
-bannerChar{
-   background-color: rgb(230, 94, 94);
-   padding: 10px;
-   font-family: adhesive-nr-eight, sans-serif;
-   font-weight: 400;
-   font-style: normal;
-   font-size: 6vw;
-}
-bannerTags{
-   position: absolute;
-   z-index: 1;
-}
-tag{
-   font-family: ferryman, sans-serif;
-   font-weight: 500;
-   font-style: normal;
-   padding: 10px;
-   background-color: rgb(142, 255, 127);
-   
-}
+
+
 sections{
   display: grid;
   place-items: center;
   grid-template-columns: auto auto auto;
   grid-gap: 5vw;
-  margin-top: 10vh;
+  margin-top: 5vh;
   margin-left: 5vw;
   margin-right: 5vw;
   margin-bottom: 10vh;
@@ -56,23 +30,23 @@ sectionTab{
    font-family: ferryman, sans-serif;
    font-weight: 500;
    font-style: normal;
-   font-size: 4vw;
+   font-size: 3.5vw;
     text-align: center;
    display: inline-block;
-   border: 2px solid rgb(36, 231, 49);
+   border: 2px solid rgb(69, 30, 95);
    padding: 1vw;
    width: 100%;
 }
 
 sectionTab:hover{
    transform: none !important;
-   background-color: rgb(142, 255, 127);
+   background-color: rgb(69, 30, 95);
 }
 
 
 .selectedTab{
-   background-color: rgb(255, 127, 210) !important; 
-   border-color: rgb(131, 47, 101);
+   background-color: rgb(136, 57, 189) !important; 
+   border-color: rgb(136, 57, 189);
 }
 
 #projectTab{
@@ -100,7 +74,7 @@ projectGallery{
 }
 
 
-#projThumbnail{
+.projThumbnail{
  background-image: url("img/12.21.2026websitebannerFinal.png");
   background-size: cover;      
   background-position: center;  
@@ -117,8 +91,10 @@ projectGallery{
   filter: brightness(50%);
 }
 
+#penanceThumbnail{
 
-#projThumbnail:hover{
+}
+#penanceThumbnail:hover{
    filter: brightness(100%);
    color: rgb(255, 255, 255);
 
@@ -139,10 +115,17 @@ aboutSection{
    grid-row: span 2;
 }
 aboutContent{
+   font-family: tchig-mono, sans-serif;
+   font-weight: 400;
+   font-style: normal;
    display: grid;
    grid-template-columns: 1fr;
 }
 aboutTitle{
+   font-family: ferryman, sans-serif;
+   font-weight: 500;
+   font-style: normal;
+   font-size: 4vw;
    font-size: 50px;
 }
 aboutBody{
